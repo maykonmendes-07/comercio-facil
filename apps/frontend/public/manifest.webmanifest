@@ -1,0 +1,26 @@
+{
+  "name": "Mercado Fácil — Controle Financeiro & PDV",
+  "short_name": "Mercado Fácil",
+  "description": "Sistema Operacional de Frente de Caixa e Gestão Simples para Pequenos Comércios",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0284c7",
+  "background_color": "#060b17",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo-nobg.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
